@@ -6,7 +6,18 @@
     <description>Recent content in statistics on Median Watch</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-uk</language>
-    <lastBuildDate>Fri, 24 Jul 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://medianwatch.netlify.app/tags/statistics/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://medianwatch.netlify.app/tags/statistics/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Tis the season</title>
+      <link>https://medianwatch.netlify.app/post/season/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://medianwatch.netlify.app/post/season/</guid>
+      <description>My PhD was in time series. The title was &amp;ldquo;On the use of the bispectrum to detect and model non-linearity&amp;rdquo;. It was an extremely enjoyable experience and I learned a lot about spectrums and Fourier series.
+It also set me up perfectly for a postdoc with Annette Dobson looking at seasonal patterns in heart disease and more work on sinusoids and longitudinal time series.
+With my new seasonal hammer, I saw everything as a nail.</description>
+    </item>
+    
     <item>
       <title>Sniffing out a bad statistic</title>
       <link>https://medianwatch.netlify.app/post/homeless/</link>
