@@ -24,4 +24,4 @@ Whilst I developed new methods to investigate seasonal patterns, I also wrote R 
 
 My R coding is not the most user friendly and there were lots of things that needed to be updated; for example, migrating all the plots to ["ggplot"](https://cloud.r-project.org/web/packages/ggplot2/index.html).
 
-Happily, I was able to lean on Nick Tierney for his expert help with getting the package in order. So after too long a wait, a major update to "season" [is now available](https://agbarnett.github.io/season/index.html). And there's even a [proper hex badge](https://github.com/agbarnett/season/blob/main/pkgdown/favicon/web-app-manifest-512x512.png) featuring artwork from my daughter.
+Happily, I was able to lean on [Nick Tierney](https://www.njtierney.com/bio.html) for his expert help with getting the package in order. So after too long a wait, a major update to "season" [is now available](https://agbarnett.github.io/season/index.html). And there's even a [proper hex badge](https://github.com/agbarnett/season/blob/main/pkgdown/favicon/web-app-manifest-512x512.png) featuring artwork from my daughter.
